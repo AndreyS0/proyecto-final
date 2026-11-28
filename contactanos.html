@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Contáctanos - Hotel Casa Cantera</title>
+    <link rel="stylesheet" type="text/css" href="css/contactanos.css">
+</head>
+<body>
+    <article>
+
+        <!-- ENCABEZADO: nombre de la empresa -->
+        <header>
+            <h1>Hotel Casa Cantera</h1>
+        </header>
+
+        <!-- MENU: lista con las ligas a las otras paginas -->
+        <ul class="menu">
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="quienes_somos.html">QUIÉNES SOMOS</a></li>
+            <li><a href="servicios.html">SERVICIOS</a></li>
+            <li><a href="contactanos.html">CONTÁCTANOS</a></li>
+        </ul>
+
+        <section>
+            <!-- Foto de la recepcion a la derecha del formulario (align="right") -->
+            <img src="imagenes/recepcion.jpg" alt="Recepción del hotel" width="340" height="227" align="right" class="derecha">
+            <h2>Contáctanos</h2>
+            <p>Llena el formulario y te responderemos lo antes posible.</p>
+
+            <!-- FORMULARIO: el boton Borrar solo funciona si todo esta dentro de form -->
+            <form>
+
+                <!-- Nombre del cliente -->
+                <p>
+                    <label for="nombre">Nombre del cliente:</label><br>
+                    <input type="text" name="nombre" id="nombre" size="35">
+                </p>
+
+                <!-- Celular -->
+                <p>
+                    <label for="celular">Celular:</label><br>
+                    <input type="text" name="celular" id="celular" size="35">
+                </p>
+
+                <!-- Mail: el navegador revisa que sea un correo -->
+                <p>
+                    <label for="mail">Mail:</label><br>
+                    <input type="email" name="mail" id="mail" size="35">
+                </p>
+
+                <!-- Tipo de servicio: lista desplegable -->
+                <p>
+                    <label for="servicio">Tipo de servicio:</label><br>
+                    <select name="servicio" id="servicio">
+                        <option value="sencilla">Habitación sencilla</option>
+                        <option value="doble">Habitación doble</option>
+                        <option value="suite">Suite</option>
+                        <option value="desayuno">Desayuno</option>
+                        <option value="cena">Cena con velas</option>
+                        <option value="alberca">Día de alberca</option>
+                    </select>
+                </p>
+
+                <!-- Cantidad de personas (el PDF pide el dato "Cantidad") -->
+                <p>
+                    <label for="cantidad">Cantidad de personas:</label><br>
+                    <input type="text" name="cantidad" id="cantidad" size="5">
+                </p>
+
+                <!-- Forma de pago: botones de opcion (solo se elige uno) -->
+                <p>
+                    <label for="pago_0">Forma de pago:</label><br>
+                    <input type="radio" name="pago" value="tarjeta" id="pago_0"> Tarjeta<br>
+                    <input type="radio" name="pago" value="deposito" id="pago_1"> Depósito<br>
+                    <input type="radio" name="pago" value="oxxo" id="pago_2"> Pago en Oxxo
+                </p>
+
+                <!-- Botones de envio y borrado -->
+                <p>
+                    <input type="submit" name="enviar" id="enviar" value="Enviar" class="enviar">
+                    <input type="reset" name="borrar" id="borrar" value="Borrar" class="borrar">
+                </p>
+
+            </form>
+        </section>
+
+        <!-- PIE DE PAGINA: nombre de los desarrolladores -->
+        <footer>
+            <p>Desarrollado por: Alejandro Andrey Saldaña Cruz, Angelo Raúl Saldaña Cruz, Gabriel Alfonso Ramirez Ramirez y Demian Villegas Bucio</p>
+        </footer>
+
+    </article>
+</body>
+</html>
