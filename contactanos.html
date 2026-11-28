@@ -30,16 +30,17 @@
             <!-- FORMULARIO: el boton Borrar solo funciona si todo esta dentro de form -->
             <form>
 
-                <!-- Nombre del cliente -->
+                <!-- Nombre del cliente: solo letras y espacios (no acepta numeros) -->
+                <!-- pattern = regla que revisa el navegador al dar Enviar; oninput = borra lo que no sea letra mientras se escribe -->
                 <p>
                     <label for="nombre">Nombre del cliente:</label><br>
-                    <input type="text" name="nombre" id="nombre" size="35">
+                    <input type="text" name="nombre" id="nombre" size="35" pattern="[A-Za-zÁÉÍÓÚÜáéíóúüÑñ ]+" title="Escribe solo letras, sin números" oninput="this.value = this.value.replace(/[^A-Za-zÁÉÍÓÚÜáéíóúüÑñ ]/g, '')">
                 </p>
 
-                <!-- Celular -->
+                <!-- Celular: solo numeros, exactamente 10 digitos (no acepta letras) -->
                 <p>
-                    <label for="celular">Celular:</label><br>
-                    <input type="text" name="celular" id="celular" size="35">
+                    <label for="celular">Celular (10 dígitos):</label><br>
+                    <input type="text" name="celular" id="celular" size="35" maxlength="10" pattern="[0-9]{10}" title="Escribe los 10 números de tu celular, sin letras ni espacios" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
                 </p>
 
                 <!-- Mail: el navegador revisa que sea un correo -->
@@ -61,10 +62,10 @@
                     </select>
                 </p>
 
-                <!-- Cantidad de personas (el PDF pide el dato "Cantidad") -->
+                <!-- Cantidad de personas (el PDF pide el dato "Cantidad"): solo numeros, minimo 1 -->
                 <p>
                     <label for="cantidad">Cantidad de personas:</label><br>
-                    <input type="text" name="cantidad" id="cantidad" size="5">
+                    <input type="text" name="cantidad" id="cantidad" size="5" maxlength="3" pattern="[1-9][0-9]*" title="Escribe solo números (mínimo 1)" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
                 </p>
 
                 <!-- Forma de pago: botones de opcion (solo se elige uno) -->
